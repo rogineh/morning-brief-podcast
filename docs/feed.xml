@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Monday, 30 November 2026</title>
+      <description>Anthropic rolls out a read-only personal finance feature in Claude, Australia's top exporters are celebrated at the national Export Awards in Canberra, Mackay Base Hospital's long-term expansion masterplan moves ahead, and construction continues on the new Gold Coast Music Hall. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="5826980" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Sunday, 29 November 2026</title>
       <description>OpenAI releases its restricted GPT-6 Cyber vulnerability-research model, Australians are forecast to spend a record amount over the Black Friday and Cyber Monday weekend, early works begin on a new Bruce Highway rest area at Gin Gin, and funding talks continue over the planned Gold Coast Arena. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="5781260" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-01.mp3" type="audio/mpeg" length="5589836" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-01.mp3</guid>
       <pubDate>Sun, 01 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Saturday, 31 October 2026</title>
-      <description>Mistral releases open weights for its trillion-parameter Large 4 model, hot inflation data lifts expectations of an RBA rate rise on Monday, Queensland irrigators race to beat a telemetry subsidy deadline, and Gold Coast Schoolies gets a ticketed beach event for the first time. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-10-31.mp3" type="audio/mpeg" length="5347220" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-10-31.mp3</guid>
-      <pubDate>Sat, 31 Oct 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
