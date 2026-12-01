@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Tuesday, 1 December 2026</title>
+      <description>Australia and its AUKUS partners sign a new submarine mobilisation agreement, Queensland again leads the nation for interstate migration gains, and the Gold Coast's major Coombabah sewage treatment plant upgrade enters final commissioning. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="4347188" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Monday, 30 November 2026</title>
       <description>The prudential regulator finalises new retirement-phase superannuation reporting standards, Queensland's housing approvals continue to fall short of the state's annual target, and the Gold Coast gears up to host the Super Sprint Race Weekend triathlon championships. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="4222724" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-02.mp3" type="audio/mpeg" length="3845036" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-02.mp3</guid>
       <pubDate>Mon, 02 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Sunday, 1 November 2026</title>
-      <description>Prime Minister Albanese travels to the Caribbean for the Commonwealth Heads of Government Meeting, Queensland introduces a new permit scheme easing freight costs for farmers, and the Gold Coast council pushes for tougher waterway pollution penalties after a Palm Beach canal incident. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-01.mp3" type="audio/mpeg" length="3975692" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-01.mp3</guid>
-      <pubDate>Sun, 01 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>

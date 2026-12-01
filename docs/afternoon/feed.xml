@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Tuesday, 1 December 2026</title>
+      <description>ChatGPT's search traffic reaches about a fifth of Google's volume, household energy bills remain a cost-of-living focus heading into Christmas, Queensland begins the design search for its first whitewater Olympic venue, and the Gold Coast's tourism sector benefits from new direct flight connections. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5821028" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Monday, 30 November 2026</title>
       <description>Anthropic's Claude for Small Business passes 900,000 installs, the annual humpback whale migration winds down amid mixed sightings data, Queensland issues its seasonal boater advisory for migrating whales, and a fresh wave of new openings lands across the Gold Coast. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="5713460" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-02.mp3" type="audio/mpeg" length="5008028" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-02.mp3</guid>
       <pubDate>Mon, 02 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Sunday, 1 November 2026</title>
-      <description>Apple overtakes Nvidia as the world's most valuable company amid AI capex jitters, the federal government won't appeal a court ruling clearing a stalled NSW gold mine, Queensland's Land Court backs a $1 billion Bowen Basin coal mine, and the Gold Coast Suns narrowly miss AFLW top four despite beating the Giants. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-01.mp3" type="audio/mpeg" length="4941020" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-01.mp3</guid>
-      <pubDate>Sun, 01 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
