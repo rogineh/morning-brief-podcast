@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Wednesday, 2 December 2026</title>
+      <description>Anthropic discloses soaring revenue and infrastructure commitments, Australian universities shine again in global rankings, Queensland pushes back on the federal gas reservation scheme, and a $580 million Broadbeach tower progresses on the Gold Coast. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-02.mp3" type="audio/mpeg" length="5789276" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Tuesday, 1 December 2026</title>
       <description>OpenAI retires two older ChatGPT voice modes ahead of a December 11 deadline, the Bureau of Meteorology flags a hot and volatile summer outlook, Ballymore's upgrade to become rugby's new national home continues, and Dreamworld unveils a $200 million hotel proposal. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5671556" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-03.mp3" type="audio/mpeg" length="5644556" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-03.mp3</guid>
       <pubDate>Tue, 03 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Monday, 2 November 2026</title>
-      <description>Credit markets grow nervous about AI debt as default insurance costs hit record highs, Australian home values post their fastest decline in decades ahead of the RBA's next rate call, Queensland's tourism economy hits a record $45.6 billion, and a Gold Coast FOI dispute reignites scrutiny of the mayor's Mar-a-Lago stay. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-02.mp3" type="audio/mpeg" length="5367380" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-02.mp3</guid>
-      <pubDate>Mon, 02 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
