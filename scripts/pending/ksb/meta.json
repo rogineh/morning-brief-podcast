@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-03",
+  "title": "Morning Brief — Thursday, 3 December 2026",
+  "description": "House prices fall across every Australian capital city for the first time in fifteen years, though mortgage repayments barely ease. The expanded Hervey Bay Hospital officially opens as the first project under Queensland's Hospital Rescue Plan, and the Gold Coast sees a $160 million beachfront apartment project approved at Palm Beach. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
