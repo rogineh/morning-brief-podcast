@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "title": "Daily Brief — Afternoon Edition — Wednesday, 2 December 2026",
+  "description": "Samsung tracks toward 800 million AI-enabled devices this year, Coles' CEO takes a bonus cut following the company's discount-pricing court loss, a key Mackay flood levee nears completion ahead of the wet season, and the Gold Coast gears up for its Twilight Relay at Broadwater Parklands. 한국어로도 브리핑을 전해드립니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
