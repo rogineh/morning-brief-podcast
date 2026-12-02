@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Wednesday, 2 December 2026</title>
+      <description>Samsung tracks toward 800 million AI-enabled devices this year, Coles' CEO takes a bonus cut following the company's discount-pricing court loss, a key Mackay flood levee nears completion ahead of the wet season, and the Gold Coast gears up for its Twilight Relay at Broadwater Parklands. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-02.mp3" type="audio/mpeg" length="5634476" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Tuesday, 1 December 2026</title>
       <description>ChatGPT's search traffic reaches about a fifth of Google's volume, household energy bills remain a cost-of-living focus heading into Christmas, Queensland begins the design search for its first whitewater Olympic venue, and the Gold Coast's tourism sector benefits from new direct flight connections. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5821028" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-03.mp3" type="audio/mpeg" length="5021420" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-03.mp3</guid>
       <pubDate>Tue, 03 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Monday, 2 November 2026</title>
-      <description>OpenAI merges ChatGPT and Codex into one shared usage allowance, Australian markets dip ahead of an expected RBA rate rise, Queensland swears in its 28th governor, and the Gold Coast weighs a night-surfing lighting trial amid shark-risk concerns. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-02.mp3" type="audio/mpeg" length="5008028" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-02.mp3</guid>
-      <pubDate>Mon, 02 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
