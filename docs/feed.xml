@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Friday, 4 December 2026</title>
+      <description>Oxford University Press names "slopaganda" its 2026 Word of the Year, Australia lifts its third-year working holiday visa cap to 25,000 with a new registration portal now open, Queensland's latest wet season outlook forecasts above-average rainfall for the state's south and centre, and the Gold Coast's Christmas Markets prepare to return to Broadwater Parklands. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="6353228" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Thursday, 3 December 2026</title>
       <description>Google begins piloting AI content payments for publishers, Melbourne's airport rail link enters a new phase with a preferred bidder selected, Queensland's Sunshine Coast rail link advances toward 2032, and the Gold Coast Convention Centre posts a $383 million economic impact result. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="6670508" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-05.mp3" type="audio/mpeg" length="5263004" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-05.mp3</guid>
       <pubDate>Thu, 05 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Wednesday, 4 November 2026</title>
-      <description>Drax, Brookfield and Radiant unveil a £20 billion AI data centre plan for North Yorkshire, Australia's corporate regulator warns super funds over complaint-handling failures, Queensland continues cleaning up after destructive supercell storms, and the Gold Coast hands its aquatic centres to a single private operator. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-04.mp3" type="audio/mpeg" length="5407508" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-04.mp3</guid>
-      <pubDate>Wed, 04 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
