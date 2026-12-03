@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Friday, 4 December 2026</title>
+      <description>Woolworths awaits a Federal Court judgment in its own fake discounts case, early works on Brisbane's Victoria Park Olympic stadium continue to ramp up ahead of 2032, and new figures show the Gold Coast remains Queensland's biggest single contributor to population growth. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="4447244" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Thursday, 3 December 2026</title>
       <description>House prices fall across every Australian capital city for the first time in fifteen years, though mortgage repayments barely ease. The expanded Hervey Bay Hospital officially opens as the first project under Queensland's Hospital Rescue Plan, and the Gold Coast sees a $160 million beachfront apartment project approved at Palm Beach. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="4364084" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-05.mp3" type="audio/mpeg" length="4208492" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-05.mp3</guid>
       <pubDate>Thu, 05 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Wednesday, 4 November 2026</title>
-      <description>The TGA approves a daily oral tablet form of Wegovy, Queensland's $18.4 billion Borumba pumped hydro project remains on hold pending a business case review, and a Gold Coast food waste composting program posts modest but growing diversion rates. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-04.mp3" type="audio/mpeg" length="4054604" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-04.mp3</guid>
-      <pubDate>Wed, 04 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
