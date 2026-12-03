@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-03",
+  "title": "Daily Brief — Afternoon Edition — Thursday, 3 December 2026",
+  "description": "OpenAI launches a beta letting businesses claim profiles and deploy customer-facing AI agents inside ChatGPT, economists widely expect the RBA to hold rates at next week's meeting, debate continues over Queensland's crocodile-inhabited 2032 Olympic rowing venue, and the Gold Coast opens tenders for its next light rail extension. 한국어로도 브리핑을 전해드립니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
