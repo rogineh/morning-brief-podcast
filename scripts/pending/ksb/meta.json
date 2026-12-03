@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04",
+  "title": "Morning Brief — Friday, 4 December 2026",
+  "description": "Woolworths awaits a Federal Court judgment in its own fake discounts case, early works on Brisbane's Victoria Park Olympic stadium continue to ramp up ahead of 2032, and new figures show the Gold Coast remains Queensland's biggest single contributor to population growth. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
