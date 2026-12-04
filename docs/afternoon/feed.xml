@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Friday, 4 December 2026</title>
+      <description>Anthropic's Agent Skills standard is now adopted by more than 70 AI platforms including rivals, Parliament passes the Digital Duty of Care Act exposing big tech to major fines, Queensland expands its Critical Minerals Fund to $250 million, and Gold Coast lifeguards extend patrol hours ahead of the summer holidays. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="6415100" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Thursday, 3 December 2026</title>
       <description>OpenAI launches a beta letting businesses claim profiles and deploy customer-facing AI agents inside ChatGPT, economists widely expect the RBA to hold rates at next week's meeting, debate continues over Queensland's crocodile-inhabited 2032 Olympic rowing venue, and the Gold Coast opens tenders for its next light rail extension. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="6282764" />
@@ -210,20 +217,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-06.mp3" type="audio/mpeg" length="5043380" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-06.mp3</guid>
       <pubDate>Fri, 06 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Thursday, 5 November 2026</title>
-      <description>Apple trims engineers' internal AI budgets, David Jones collapses into voluntary administration for the first time in its 188-year history, Mackay uses new police banning powers for the first time, and the Gold Coast mayor seeks a land deal to close a $400 million arena funding gap. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-05.mp3" type="audio/mpeg" length="4861316" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-05.mp3</guid>
-      <pubDate>Thu, 05 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Wednesday, 4 November 2026</title>
-      <description>Apple opens its Siri AI developer preview to all app makers, the High Court orders Uber to pay $81 million in payroll tax, a Queensland court quashes a mining decision over a Cape York consultation failure, and the Gold Coast Suns prepare to host Hawthorn in an AFLW elimination final. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-04.mp3" type="audio/mpeg" length="5154524" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-04.mp3</guid>
-      <pubDate>Wed, 04 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>

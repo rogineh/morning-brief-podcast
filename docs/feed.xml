@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Saturday, 5 December 2026</title>
+      <description>Anthropic's shares remain volatile two weeks after its record Nasdaq debut, cost-of-living pressure is cutting into household Christmas spending nationwide, Queensland confirms the design team for its first whitewater Olympic venue at Birkdale, and the Gold Coast finalises New Year's Eve fireworks plans across the city. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-05.mp3" type="audio/mpeg" length="6235652" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-05.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Friday, 4 December 2026</title>
       <description>Oxford University Press names "slopaganda" its 2026 Word of the Year, Australia lifts its third-year working holiday visa cap to 25,000 with a new registration portal now open, Queensland's latest wet season outlook forecasts above-average rainfall for the state's south and centre, and the Gold Coast's Christmas Markets prepare to return to Broadwater Parklands. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="6353228" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-06.mp3" type="audio/mpeg" length="5232716" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-06.mp3</guid>
       <pubDate>Fri, 06 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Thursday, 5 November 2026</title>
-      <description>Canva restructures as AI reshapes its workforce, property valuers say a housing recovery is unlikely before late 2027, Queensland's Taroom Trough drilling results exceed expectations, and a Gold Coast youth service marks 40 years of frontline support. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-05.mp3" type="audio/mpeg" length="5263004" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-05.mp3</guid>
-      <pubDate>Thu, 05 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
