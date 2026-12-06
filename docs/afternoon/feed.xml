@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Sunday, 6 December 2026</title>
+      <description>The NHS recommends a new AI tool that detects hidden heart disease risk from routine scans, electric vehicles claim a record share of Australian new car sales, Ingham Hospital's new CT scanner nears operation, and Australia's first footpath delivery robots begin running on the Gold Coast. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-06.mp3" type="audio/mpeg" length="6309836" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-06.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Saturday, 5 December 2026</title>
       <description>The NeurIPS AI research conference opens its 40th edition in Sydney tomorrow, Virgin Australia expands its Sydney-Doha capacity to three daily departures, Queensland's Year 12 students approach results day, and Gold Coast theme parks roll out new summer attractions. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-05.mp3" type="audio/mpeg" length="6223916" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-07.mp3" type="audio/mpeg" length="5202692" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-07.mp3</guid>
       <pubDate>Sat, 07 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Friday, 6 November 2026</title>
-      <description>A brutal overnight tech sell-off wipes $2.3 trillion off markets, a political fight erupts over where Australia's data centres should be built, Queensland's $32 billion Western Downs data centre secures a builder and power link, and the Gold Coast records its hottest November day in 30 years alongside an overnight blackout. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-06.mp3" type="audio/mpeg" length="5043380" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-06.mp3</guid>
-      <pubDate>Fri, 06 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
