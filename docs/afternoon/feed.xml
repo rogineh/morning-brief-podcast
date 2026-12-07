@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Monday, 7 December 2026</title>
+      <description>A European consortium releases its first fully open large language model, the federal government finalises superannuation performance test reforms aimed at unlocking housing investment, permits open soon for Queensland's iconic Thorsborne Trail, and a new Gold Coast water plan takes effect. 한국어로도 브리핑을 전해드립니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-07.mp3" type="audio/mpeg" length="6558020" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Sunday, 6 December 2026</title>
       <description>The NHS recommends a new AI tool that detects hidden heart disease risk from routine scans, electric vehicles claim a record share of Australian new car sales, Ingham Hospital's new CT scanner nears operation, and Australia's first footpath delivery robots begin running on the Gold Coast. 한국어로도 브리핑을 전해드립니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-06.mp3" type="audio/mpeg" length="6309836" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-08.mp3" type="audio/mpeg" length="5213444" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-08.mp3</guid>
       <pubDate>Sun, 08 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Saturday, 7 November 2026</title>
-      <description>CrowdStrike launches an AI kill switch for rogue agents, Australia prepares to lead COP31 negotiations in Turkey, Queensland reports falling bail-related victim numbers ahead of tougher laws, and the Gold Coast hosts hundreds of outrigger paddlers at the Pan Pacific Masters Games. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-07.mp3" type="audio/mpeg" length="5202692" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-07.mp3</guid>
-      <pubDate>Sat, 07 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
