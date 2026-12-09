@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Wednesday, 9 December 2026</title>
+      <description>YouTube excludes fully AI-generated music from its subscription royalty pool, the Future Fund posts a 14.8 per cent annual return as its long-serving chief prepares to depart, Queensland state schools count down to Friday's end of term, and the Gold Coast's Christmas in Broadbeach celebrations get set to open. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-09.mp3" type="audio/mpeg" length="5807444" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition, Tuesday 8 December 2026</title>
       <description>A credential-stealing malware campaign disguised as AI coding skills hits hundreds of GitHub repos, the Reserve Bank holds the cash rate at 4.85 per cent in its final decision of the year, Queensland's expanded ambulance clinical hub now handles 1,800 calls a day, and the Gold Coast gets the green light for Dreamworld's major Coomera expansion. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-08.mp3" type="audio/mpeg" length="6128348" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-10.mp3" type="audio/mpeg" length="4902716" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-10.mp3</guid>
       <pubDate>Tue, 10 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Monday, 9 November 2026</title>
-      <description>The New York Times and Tribune papers sue Brave Software over AI scraping that reached Anthropic and others, Australians mark the lead-up to Remembrance Day, Queensland braces for its severe weather season, and Dreamworld's owner unveils a major Gold Coast hotel precinct plan. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-09.mp3" type="audio/mpeg" length="4572236" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-09.mp3</guid>
-      <pubDate>Mon, 09 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
