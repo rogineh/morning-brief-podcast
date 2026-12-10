@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Thursday, 10 December 2026</title>
+      <description>Australia marks one year since under-16 social media age restrictions took effect, a new working group forms to drive PFAS contamination remediation around a Defence base in Queensland's Darling Downs, and a popular Burleigh Heads pub reopens after a $3.5 million renovation. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-10.mp3" type="audio/mpeg" length="4625372" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-10.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Wednesday, 9 December 2026</title>
       <description>Federal parliament passes a domestic gas reservation scheme requiring exporters to set aside supply from 2028, Queensland sporting clubs race to apply for disaster recovery grants before Monday's deadline, and tenders go out for the Gold Coast's light rail extension linking Southport's hospital to Harbour Town. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-09.mp3" type="audio/mpeg" length="4319492" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-11.mp3" type="audio/mpeg" length="3891860" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-11.mp3</guid>
       <pubDate>Wed, 11 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Tuesday, 10 November 2026</title>
-      <description>One Nation edges back ahead of Labor in fresh national polling, Queensland's new bail laws receive formal assent ahead of their late-November start, and the Gold Coast wraps up a major beach sand replenishment campaign. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-10.mp3" type="audio/mpeg" length="4194860" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-10.mp3</guid>
-      <pubDate>Tue, 10 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
