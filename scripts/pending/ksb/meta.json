@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "title": "Morning Brief — Saturday, 12 December 2026",
+  "description": "The opening Test of the summer cricket season reaches its final days at Perth Stadium, the first completed section of a major Queensland beef-roads upgrade eases freight bottlenecks, and plans progress for a revitalised, permanently pedestrian Surfers Paradise Esplanade on the Gold Coast. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
