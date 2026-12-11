@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Saturday, 12 December 2026</title>
+      <description>Google rolls out its latest image generation model with new creative controls, October building approvals data shows detached houses easing while apartment approvals climb in Queensland, and the Gold Coast expands its lifeguard patrols to dozens of beaches as the summer holiday season begins. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-12.mp3" type="audio/mpeg" length="6666404" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Friday, 11 December 2026</title>
       <description>OpenAI announces its first Korean pop-up event in Seoul showcasing its Dots AI agent, new banking data shows rental growth slowing to its weakest pace in almost two years, Queensland opens a new electrotechnology training facility to ease an apprentice bottleneck, and construction nears on a $350 million Coolangatta apartment tower. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-11.mp3" type="audio/mpeg" length="6542276" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-13.mp3" type="audio/mpeg" length="5130116" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-13.mp3</guid>
       <pubDate>Fri, 13 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Thursday, 12 November 2026</title>
-      <description>Google, Microsoft and OpenAI back a shared AI-training opt-out standard, Australia records its highest-ever GP trainee intake, Queensland funds new housing infrastructure in Bundaberg, and the Gold Coast's height uplift legal battle continues. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-12.mp3" type="audio/mpeg" length="5112572" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-12.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
