@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Saturday, 12 December 2026</title>
+      <description>OpenAI rolls out new ChatGPT safeguards for conversations showing a persistent interest in violence, authorities warn of elevated bushfire risk across southeastern Australia this summer, Queensland unveils a ten-year plan to support volunteers ahead of the 2032 Olympics, and a Surfers Paradise hotel opens four new European-inspired dining venues. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-12.mp3" type="audio/mpeg" length="6668732" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Friday, 11 December 2026</title>
       <description>Nvidia, Microsoft, OpenAI and Notion launch a joint push for interoperable AI agent standards, a new intergenerational report projects rising government spending as the population ages, Queensland's drone shark-spotting program expands for the summer holidays, and the Gold Coast hosts a major school volleyball tournament. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-11.mp3" type="audio/mpeg" length="6578396" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-13.mp3" type="audio/mpeg" length="4943252" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-13.mp3</guid>
       <pubDate>Fri, 13 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Thursday, 12 November 2026</title>
-      <description>OpenAI partners with security firm Hacktron, Australia's open banking rules extend to major non-bank lenders, Queensland unveils a new freight delivery plan, and the Gold Coast's Pan Pacific Masters Games head into their final days. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-12.mp3" type="audio/mpeg" length="4761812" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-12.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
