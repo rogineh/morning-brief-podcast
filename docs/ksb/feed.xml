@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Sunday, 13 December 2026</title>
+      <description>Businesses and shoppers continue adjusting to life after the national card surcharge ban, a contractor is locked in for a major Cairns hospital expansion, and construction ramps up at the Gold Coast's new Coomera Hospital with civil works set to begin within weeks. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-13.mp3" type="audio/mpeg" length="4733540" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-13.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Saturday, 12 December 2026</title>
       <description>The opening Test of the summer cricket season reaches its final days at Perth Stadium, the first completed section of a major Queensland beef-roads upgrade eases freight bottlenecks, and plans progress for a revitalised, permanently pedestrian Surfers Paradise Esplanade on the Gold Coast. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-12.mp3" type="audio/mpeg" length="4625900" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-14.mp3" type="audio/mpeg" length="4191836" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-14.mp3</guid>
       <pubDate>Sat, 14 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Friday, 13 November 2026</title>
-      <description>Australian households continue to see electricity price relief under the latest default market offer, land is secured in Rockhampton for a new Queensland Academy for Health Sciences, and the Gold Coast Convention Centre reaffirms its economic impact. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-13.mp3" type="audio/mpeg" length="4189892" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-13.mp3</guid>
-      <pubDate>Fri, 13 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
