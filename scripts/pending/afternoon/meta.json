@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-13",
+  "title": "Daily Brief — Afternoon Edition — Sunday, 13 December 2026",
+  "description": "Anthropic's Dario Amodei is named a major magazine's 2026 Person of the Year, Australian authorities hold emergency talks with banks and insurers after a wave of cyberattacks, a Far North Queensland critical minerals mine expansion creates new regional jobs, and construction begins on a luxury Budds Beach tower on the Gold Coast. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
