@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Tuesday, 15 December 2026</title>
+      <description>The Reserve Bank holds the cash rate at 4.85% at its final meeting of the year, Queensland's tougher drink and drug driving laws take hold after coming into force this month, and the Gold Coast welcomes a new council CEO in Alisha Mitchell. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-15.mp3" type="audio/mpeg" length="3904100" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-15.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Monday, 14 December 2026</title>
       <description>The federal government outlines progress on building a sovereign missile manufacturing industry, Queensland opens a second round of manufacturing grants weighted toward regional businesses, and a major Gold Coast bus network upgrade introduces a new 15-minute-frequency route. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-14.mp3" type="audio/mpeg" length="4765532" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-16.mp3" type="audio/mpeg" length="3805100" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-16.mp3</guid>
       <pubDate>Mon, 16 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Sunday, 15 November 2026</title>
-      <description>New aged care resident protections take effect nationally, Queensland's export award winners head to next week's national finals in Canberra, and the Gold Coast's airport progresses its 20-year master plan ahead of the 2032 Olympics. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-15.mp3" type="audio/mpeg" length="4130852" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-15.mp3</guid>
-      <pubDate>Sun, 15 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
