@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Wednesday, 16 December 2026</title>
+      <description>OpenAI retires six legacy API models including GPT-5 and o3, department store chain David Jones closes around 19 stores nationally, the Great Barrier Reef's annual mass coral spawning event gets underway, and the Gold Coast seeks community input on nature-based tourism plans for South Stradbroke Island. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-16.mp3" type="audio/mpeg" length="4990412" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Tuesday, 15 December 2026</title>
       <description>Chinese AI firm MiniMax unveils its massive M4 model built to run on domestic Huawei chips rather than Nvidia hardware, the federal government's mid-year budget update reveals $26.6 billion in savings, Queensland confirms plans for new long-distance passenger trains on the North Coast Line, and the Gold Coast opens expressions of interest for the next light rail extension north to Harbour Town. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-15.mp3" type="audio/mpeg" length="5150444" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-17.mp3" type="audio/mpeg" length="5202548" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-17.mp3</guid>
       <pubDate>Tue, 17 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Monday, 16 November 2026</title>
-      <description>World governments and AI companies sign the Paris Call for AI safety, Qantas confirms 850 corporate job cuts amid an offshoring push, the Kangaroos claim a fourth straight Rugby League World Cup title at Suncorp Stadium, and the Gold Coast's planned arena advances toward its 2030 opening. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-16.mp3" type="audio/mpeg" length="5325356" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-16.mp3</guid>
-      <pubDate>Mon, 16 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
