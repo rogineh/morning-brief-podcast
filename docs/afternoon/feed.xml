@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Wednesday, 16 December 2026</title>
+      <description>Anthropic is set to join the Nasdaq-100 on December 21, New South Wales becomes the third state to ban smart glasses in public schools, Queensland authorities repeat summer beach safety advice ahead of Christmas, and the Gold Coast presses on with Burleigh Heads foreshore planning. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-16.mp3" type="audio/mpeg" length="5038364" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Tuesday, 15 December 2026</title>
       <description>AI assistant Instinct partners with Google to land inside Google Messages via RCS, a new $1,500 surcharge hits certain onshore visa applications, three North Queensland flood resilience projects move toward construction, and the Gold Coast's social and affordable housing pipeline keeps growing. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-15.mp3" type="audio/mpeg" length="4670756" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-17.mp3" type="audio/mpeg" length="5319452" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-17.mp3</guid>
       <pubDate>Tue, 17 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Monday, 16 November 2026</title>
-      <description>MiniMax releases its open-weight H3-Image model, the NDIS reform rollout bans provider kickbacks later this month, Brisbane boosts quarry capacity ahead of the 2032 Olympics, and the Gold Coast finalises Schoolies Week safety plans. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-16.mp3" type="audio/mpeg" length="5352284" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-16.mp3</guid>
-      <pubDate>Mon, 16 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
