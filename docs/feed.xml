@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Thursday, 17 December 2026</title>
+      <description>ZoomInfo acquires AI email-intelligence startup Lavender, major banks diverge on when the RBA will next cut rates, the new Bundaberg Hospital project welcomes fresh community input, and new police powers targeting anti-social behaviour take effect in Burleigh and Southport on the Gold Coast. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-17.mp3" type="audio/mpeg" length="4904540" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Wednesday, 16 December 2026</title>
       <description>OpenAI retires six legacy API models including GPT-5 and o3, department store chain David Jones closes around 19 stores nationally, the Great Barrier Reef's annual mass coral spawning event gets underway, and the Gold Coast seeks community input on nature-based tourism plans for South Stradbroke Island. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-16.mp3" type="audio/mpeg" length="4990412" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-18.mp3" type="audio/mpeg" length="5267636" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-18.mp3</guid>
       <pubDate>Wed, 18 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Tuesday, 17 November 2026</title>
-      <description>Microsoft's Ignite conference kicks off in San Francisco, the RBA's November minutes are due later today, Queensland celebrates its 41st Tourism Awards, and the Gold Coast's convention centre posts a $383 million economic contribution for the year. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-17.mp3" type="audio/mpeg" length="5202548" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-17.mp3</guid>
-      <pubDate>Tue, 17 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
