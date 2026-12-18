@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-18",
+  "title": "Daily Brief — Afternoon Edition — Friday, 18 December 2026",
+  "description": "Google reportedly pauses work with AI data-labelling startup Mercor amid a cyberattack probe, Woolworths confirms its cyberattacks have cost $180 million in lost sales, Queensland unveils new recycling infrastructure funding, and the Gold Coast posts record tourism numbers. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
