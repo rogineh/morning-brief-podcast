@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Saturday, 19 December 2026</title>
+      <description>Severe heatwave warnings cover much of southern Australia ahead of Christmas, Queensland's visitor spending hits a record $45.9 billion, and the Gold Coast's Tallebudgera Creek reopens after Cyclone Alfred repair works are completed. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-19.mp3" type="audio/mpeg" length="3591212" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Friday, 18 December 2026</title>
       <description>Australia and New Zealand battle through day one of the second Test in Adelaide, Queensland completes road safety upgrades on the Isis Highway near Bundaberg, and the Gold Coast's first female-friendly modular changeroom opens at Coomera Sports Park. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-18.mp3" type="audio/mpeg" length="3760772" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-20.mp3" type="audio/mpeg" length="3745028" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-20.mp3</guid>
       <pubDate>Fri, 20 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Thursday, 19 November 2026</title>
-      <description>A new Veterans' Hub takes shape in Geelong as national support reforms continue, Queensland unveils a ten-year freight strategy, and a Bond University graduate is named Queensland's Rhodes Scholar. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-19.mp3" type="audio/mpeg" length="3763388" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-19.mp3</guid>
-      <pubDate>Thu, 19 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>

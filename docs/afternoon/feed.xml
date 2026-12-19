@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Saturday, 19 December 2026</title>
+      <description>Google launches its first full-duplex AI model, Gemini Live Duplex 1, the energy regulator finalises changes expected to save households on power bills, Far North Queensland's Millaa Millaa Falls reopens after an upgrade, and the Gold Coast Hockey Centre is locked in as a Brisbane 2032 venue. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-19.mp3" type="audio/mpeg" length="4812236" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Friday, 18 December 2026</title>
       <description>Google reportedly pauses work with AI data-labelling startup Mercor amid a cyberattack probe, Woolworths confirms its cyberattacks have cost $180 million in lost sales, Queensland unveils new recycling infrastructure funding, and the Gold Coast posts record tourism numbers. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-18.mp3" type="audio/mpeg" length="4846580" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-20.mp3" type="audio/mpeg" length="5159300" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-20.mp3</guid>
       <pubDate>Fri, 20 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Thursday, 19 November 2026</title>
-      <description>Swiss robotics firm Embodied AI unveils its cage-free factory robot AIR, the ACCC renews Black Friday scam warnings, a major biomanufacturing facility opens in south Brisbane, and the Gold Coast opens its expression-of-interest process for the next light rail extension. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-19.mp3" type="audio/mpeg" length="5411828" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-19.mp3</guid>
-      <pubDate>Thu, 19 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
