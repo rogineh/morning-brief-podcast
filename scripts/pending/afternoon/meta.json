@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-19",
+  "title": "Daily Brief — Afternoon Edition — Saturday, 19 December 2026",
+  "description": "Google launches its first full-duplex AI model, Gemini Live Duplex 1, the energy regulator finalises changes expected to save households on power bills, Far North Queensland's Millaa Millaa Falls reopens after an upgrade, and the Gold Coast Hockey Centre is locked in as a Brisbane 2032 venue. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
