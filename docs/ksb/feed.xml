@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Monday, 21 December 2026</title>
+      <description>Today's brief covers slowing population growth in new ABS migration data, new hospital beds opening in Cairns and Townsville under Queensland's Hospital Rescue Plan, and a major step forward for the Gold Coast's largest future parkland, Greenheart. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-21.mp3" type="audio/mpeg" length="4602140" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Sunday, 20 December 2026</title>
       <description>Charities report rising demand and falling donations this Christmas amid cost-of-living pressures, Brisbane's free Starz Christmas Spectacular lights up Queen Street Mall, and the Gold Coast's Robina David Jones store remains among those closing nationally. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-20.mp3" type="audio/mpeg" length="3764972" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-22.mp3" type="audio/mpeg" length="3660596" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-22.mp3</guid>
       <pubDate>Sun, 22 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Saturday, 21 November 2026</title>
-      <description>Australia's corporate regulator issues a final warning over superannuation switching cold calls, a $36 million project progresses to secure Woorabinda's long-term water supply, and fresh figures show the Gold Coast's jobs market outperforming the rest of Queensland. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-21.mp3" type="audio/mpeg" length="3929252" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-21.mp3</guid>
-      <pubDate>Sat, 21 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
