@@ -19,6 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Build the newest main, not the commit that triggered this run.
+          # When two shows push minutes apart, the queued run would otherwise
+          # rebuild the first show's already-published script and its push
+          # would conflict on docs/feed.xml and the episode mp3.
+          ref: main
 
       - name: Check for pending script
         id: check
