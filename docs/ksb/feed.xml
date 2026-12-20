@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Sunday, 20 December 2026</title>
+      <description>Charities report rising demand and falling donations this Christmas amid cost-of-living pressures, Brisbane's free Starz Christmas Spectacular lights up Queen Street Mall, and the Gold Coast's Robina David Jones store remains among those closing nationally. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-20.mp3" type="audio/mpeg" length="3764972" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Saturday, 19 December 2026</title>
       <description>Severe heatwave warnings cover much of southern Australia ahead of Christmas, Queensland's visitor spending hits a record $45.9 billion, and the Gold Coast's Tallebudgera Creek reopens after Cyclone Alfred repair works are completed. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-19.mp3" type="audio/mpeg" length="3591212" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-21.mp3" type="audio/mpeg" length="3929252" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-21.mp3</guid>
       <pubDate>Sat, 21 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Friday, 20 November 2026</title>
-      <description>Australia chairs COP31 negotiations in Antalya, Queensland's regional Community Cabinet program continues with new funding for Goondiwindi, and the Gold Coast Suns wrap up a club-record AFLW season. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-20.mp3" type="audio/mpeg" length="3745028" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-20.mp3</guid>
-      <pubDate>Fri, 20 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>

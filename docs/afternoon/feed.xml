@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Sunday, 20 December 2026</title>
+      <description>Meta launches its personal AI agent Muse in India, Australia and New Zealand battle through day four of the second Adelaide Test amid injury concerns, Queensland police launch Operation Mistletoe for the holiday period, and the Gold Coast's Currumbin Christmas Carols mark their tenth year. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-20.mp3" type="audio/mpeg" length="4977692" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Saturday, 19 December 2026</title>
       <description>Google launches its first full-duplex AI model, Gemini Live Duplex 1, the energy regulator finalises changes expected to save households on power bills, Far North Queensland's Millaa Millaa Falls reopens after an upgrade, and the Gold Coast Hockey Centre is locked in as a Brisbane 2032 venue. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-19.mp3" type="audio/mpeg" length="4812236" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-21.mp3" type="audio/mpeg" length="4951820" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-21.mp3</guid>
       <pubDate>Sat, 21 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Friday, 20 November 2026</title>
-      <description>Alibaba opens a limited preview of its Qwen4-Max AI model, markets raise bets on an RBA rate cut after yesterday's jobs shock, Queensland's Rockhampton TAFE Excellence Precinct advances, and international T20 cricket returns to the Gold Coast next week. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-20.mp3" type="audio/mpeg" length="5159300" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-20.mp3</guid>
-      <pubDate>Fri, 20 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
