@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-23",
+  "title": "Morning Brief — Wednesday, 23 December 2026",
+  "description": "Today's brief covers the Bureau of Meteorology's Christmas Day forecast of extremes across the country, disaster assistance activated for seven storm-hit councils in southern Queensland, and record traveller numbers expected at Gold Coast Airport over the holiday peak. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
