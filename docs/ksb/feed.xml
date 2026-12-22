@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Wednesday, 23 December 2026</title>
+      <description>Today's brief covers the Bureau of Meteorology's Christmas Day forecast of extremes across the country, disaster assistance activated for seven storm-hit councils in southern Queensland, and record traveller numbers expected at Gold Coast Airport over the holiday peak. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-23.mp3" type="audio/mpeg" length="4318100" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Tuesday, 22 December 2026</title>
       <description>Today's brief covers a notable fall in national property values alongside steeper housing finance declines, a new road link opening in Queensland's Somerset region to unlock future housing, and progress on the new Coomera Hospital as its builder is locked in. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-22.mp3" type="audio/mpeg" length="4348844" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-24.mp3" type="audio/mpeg" length="3971132" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Monday, 23 November 2026</title>
-      <description>Canberra's Commonwealth Prac Payment expands to ten more health disciplines, Queensland's expanded Hervey Bay Hospital officially opens, and Gold Coast road-safety firm Acusensus keeps winning new US state contracts. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-23.mp3" type="audio/mpeg" length="3985412" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
