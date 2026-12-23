@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-24",
+  "title": "Morning Brief — Thursday, 24 December 2026",
+  "description": "Today's brief covers Australia's airports and roads bracing for one of the busiest travel periods of the year, an elevated bushfire risk warning for central and southern Queensland, and Gold Coast beaches preparing for huge crowds over Christmas Eve and Christmas Day. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
