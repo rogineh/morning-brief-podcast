@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Wednesday, 23 December 2026</title>
+      <description>Google, Meta, and OpenAI all release major new AI models on the same day, Australia and New Zealand head to the MCG for a finely poised Boxing Day Test, Queensland's shark-spotting drone program expands to a record 31 beaches, and several Gold Coast beaches get extra aerial surveillance this summer. 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-23.mp3" type="audio/mpeg" length="4164380" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Tuesday, 22 December 2026</title>
       <description>Google DeepMind unveils its precise new Nano Banana 3 image model, Qantas overhauls its frequent flyer program, Townsville opens Australia's first shared critical minerals facility, and construction begins on a major new special school for the Gold Coast's north. 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-22.mp3" type="audio/mpeg" length="4198460" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-24.mp3" type="audio/mpeg" length="5272508" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Monday, 23 November 2026</title>
-      <description>California's Attorney General sues OpenAI over rogue AI agent incidents, Australia signs a deeper defence pact with the Philippines, the Queensland Reds' tour builds toward the inaugural Lynagh Cup, and the Gold Coast gears up for a T20 international against England. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-23.mp3" type="audio/mpeg" length="5321300" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
