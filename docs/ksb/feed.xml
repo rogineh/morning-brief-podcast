@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Thursday, 24 December 2026</title>
+      <description>Today's brief covers Australia's airports and roads bracing for one of the busiest travel periods of the year, an elevated bushfire risk warning for central and southern Queensland, and Gold Coast beaches preparing for huge crowds over Christmas Eve and Christmas Day. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-24.mp3" type="audio/mpeg" length="4373540" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Wednesday, 23 December 2026</title>
       <description>Today's brief covers the Bureau of Meteorology's Christmas Day forecast of extremes across the country, disaster assistance activated for seven storm-hit councils in southern Queensland, and record traveller numbers expected at Gold Coast Airport over the holiday peak. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-23.mp3" type="audio/mpeg" length="4318100" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-25.mp3" type="audio/mpeg" length="3915212" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-25.mp3</guid>
       <pubDate>Wed, 25 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Tuesday, 24 November 2026</title>
-      <description>The Department of Veterans' Affairs reports dramatically faster claims processing after legislative reform, Queensland completes the first stage of its $500 million Beef Roads Program, and Griffith University climbs nearly 40 places in global university rankings. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-24.mp3" type="audio/mpeg" length="3971132" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-24.mp3</guid>
-      <pubDate>Tue, 24 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
