@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Friday, 25 December 2026</title>
+      <description>Today's brief covers charities and volunteers hosting free Christmas lunches nationwide, a community Christmas lunch in Maryborough for Queenslanders who might otherwise spend the day alone, and a handful of Gold Coast venues opening their doors for Christmas Day dining. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-25.mp3" type="audio/mpeg" length="4276172" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-25.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Thursday, 24 December 2026</title>
       <description>Today's brief covers Australia's airports and roads bracing for one of the busiest travel periods of the year, an elevated bushfire risk warning for central and southern Queensland, and Gold Coast beaches preparing for huge crowds over Christmas Eve and Christmas Day. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-24.mp3" type="audio/mpeg" length="4373540" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-26.mp3" type="audio/mpeg" length="3944660" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-26.mp3</guid>
       <pubDate>Thu, 26 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Wednesday, 25 November 2026</title>
-      <description>Families continue adjusting to Australia's expanded six-month paid parental leave scheme, Townsville's first critical minerals processing facility officially opens, and the Gold Coast council progresses its first dedicated conservation area. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-25.mp3" type="audio/mpeg" length="3915212" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-25.mp3</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
