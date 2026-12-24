@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-24",
+  "title": "Daily Brief — Afternoon Edition — Thursday, 24 December 2026",
+  "description": "Anthropic updates Claude's constitution with new rules on AI agent behaviour, a reminder on Christmas Day trading hours as shops close nationwide, Queensland urges patience for retail workers over the festive rush, and Gold Coast families gather for Christmas Carols in Robina tonight. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
