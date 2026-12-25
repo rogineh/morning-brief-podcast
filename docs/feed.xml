@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Saturday, 26 December 2026</title>
+      <description>Apple sharply cuts daily Siri AI request limits, the Boxing Day Test begins at the MCG as national Boxing Day sales kick off, Queensland cleans up after Christmas Day storms, and dozens of Gold Coast families remain displaced after a crane collapse at a Southport tourist park.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-26.mp3" type="audio/mpeg" length="5948852" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Friday, 25 December 2026</title>
       <description>A historian's AI model teaches itself to run a microfilm scanner, Australians mark Christmas Day amid weather extremes nationwide, Queensland's bushfire risk remains elevated over the holiday, and Gold Coast beaches fill with families for a Christmas Day swim.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-25.mp3" type="audio/mpeg" length="5850212" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-27.mp3" type="audio/mpeg" length="5591540" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Thursday, 26 November 2026</title>
-      <description>Australian AI infrastructure firm Firmus secures a $2 billion equity raise, Northern Territory land councils renew criticism of federal environmental law reform, Brisbane's new Olympic stadium hits an earthworks milestone, and a major new manufacturing facility breaks ground at Yatala on the Gold Coast. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-26.mp3" type="audio/mpeg" length="5447948" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
