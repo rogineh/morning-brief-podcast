@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Saturday, 26 December 2026</title>
+      <description>Today's brief covers the Sydney to Hobart Yacht Race starting from Sydney Harbour, Queensland surf lifesavers bracing for a busy Boxing Day at the beach, and heightened lifeguard alert along the Gold Coast as crowds return after a stormy few days. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-26.mp3" type="audio/mpeg" length="4423244" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Friday, 25 December 2026</title>
       <description>Today's brief covers charities and volunteers hosting free Christmas lunches nationwide, a community Christmas lunch in Maryborough for Queenslanders who might otherwise spend the day alone, and a handful of Gold Coast venues opening their doors for Christmas Day dining. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-25.mp3" type="audio/mpeg" length="4276172" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-27.mp3" type="audio/mpeg" length="4009508" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Thursday, 26 November 2026</title>
-      <description>Australian citrus growers secure easier access to the South Korean market, construction on the new Bundaberg Hospital moves into its main building phase, and the Gold Coast's Burleigh Town Hotel reopens after a $4.5 million renovation. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-26.mp3" type="audio/mpeg" length="3944660" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
