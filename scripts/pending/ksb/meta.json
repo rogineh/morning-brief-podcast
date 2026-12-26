@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-27",
+  "title": "Morning Brief — Sunday, 27 December 2026",
+  "description": "Australians spend a record $1.64 billion on Boxing Day, though economists warn slowing real spending and 4.9% inflation are squeezing retailer margins. A new climate study warns of a potentially catastrophic coral bleaching season ahead for the Great Barrier Reef. Gold Coast theme park Dreamworld posts a 44% jump in visitor numbers and a return to profit. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
