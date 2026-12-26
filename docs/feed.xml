@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Sunday, 27 December 2026</title>
+      <description>Apple patches an actively exploited zero-day in iOS and iPadOS credited to OpenAI and Citizen Lab researchers. Sydney braces for a record New Year's Eve fireworks crowd. Queensland councils and police step up holiday safety messaging ahead of New Year's. Gold Coast locks in multiple free fireworks sites and ticketed events for New Year's Eve.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-27.mp3" type="audio/mpeg" length="5919452" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Saturday, 26 December 2026</title>
       <description>Apple sharply cuts daily Siri AI request limits, the Boxing Day Test begins at the MCG as national Boxing Day sales kick off, Queensland cleans up after Christmas Day storms, and dozens of Gold Coast families remain displaced after a crane collapse at a Southport tourist park.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-26.mp3" type="audio/mpeg" length="5948852" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-28.mp3" type="audio/mpeg" length="5674388" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-28.mp3</guid>
       <pubDate>Sat, 28 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Friday, 27 November 2026</title>
-      <description>Washington's tightened AI chip export rules to China bite a week in, the RBA's latest rate rise to 4.85% keeps squeezing mortgage holders, a Queensland committee wraps up its review of mining objection reforms, and the Gold Coast winds down its annual Schoolies Week. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-27.mp3" type="audio/mpeg" length="5591540" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-27.mp3</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
