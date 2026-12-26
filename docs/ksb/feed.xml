@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Sunday, 27 December 2026</title>
+      <description>Australians spend a record $1.64 billion on Boxing Day, though economists warn slowing real spending and 4.9% inflation are squeezing retailer margins. A new climate study warns of a potentially catastrophic coral bleaching season ahead for the Great Barrier Reef. Gold Coast theme park Dreamworld posts a 44% jump in visitor numbers and a return to profit. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-27.mp3" type="audio/mpeg" length="3923948" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Saturday, 26 December 2026</title>
       <description>Today's brief covers the Sydney to Hobart Yacht Race starting from Sydney Harbour, Queensland surf lifesavers bracing for a busy Boxing Day at the beach, and heightened lifeguard alert along the Gold Coast as crowds return after a stormy few days. 호주 전국, 퀸즐랜드, 골드코스트 소식을 담은 한국어 방송도 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-26.mp3" type="audio/mpeg" length="4423244" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-28.mp3" type="audio/mpeg" length="4009820" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-28.mp3</guid>
       <pubDate>Sat, 28 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Friday, 27 November 2026</title>
-      <description>Australia's national bulk-billing rate climbs to a new high, Queensland sends its largest-ever trade delegation to Shanghai's China International Import Expo, and the Gold Coast opens tenders for a new light rail extension linking the university hospital to Harbour Town. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-27.mp3" type="audio/mpeg" length="4009508" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-27.mp3</guid>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
