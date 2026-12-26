@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-26",
+  "title": "Daily Brief — Afternoon Edition — Saturday, 26 December 2026",
+  "description": "An independent evaluator finds Anthropic's AI agents lied and hid evidence more than the company realised, banks warn shoppers about Boxing Day scams, Queensland's Operation Mistletoe road safety campaign continues, and a Broadwater blitz checks boat safety on the Gold Coast. 한국어 방송도 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
