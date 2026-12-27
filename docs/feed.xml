@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Monday, 28 December 2026</title>
+      <description>Anthropic restricts its next Claude Opus model from assisting with AI pretraining research and delays its own training run, citing the risk of irreversible algorithmic shortcuts. Woolworths grapples with a costly second cyberattack in a week that has drawn in the federal government. Queensland marks its substitute Boxing Day public holiday with shops staying open under extended trading hours. The Gold Coast rides record visitor numbers into another bumper summer season. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-28.mp3" type="audio/mpeg" length="5852084" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Sunday, 27 December 2026</title>
       <description>Apple patches an actively exploited zero-day in iOS and iPadOS credited to OpenAI and Citizen Lab researchers. Sydney braces for a record New Year's Eve fireworks crowd. Queensland councils and police step up holiday safety messaging ahead of New Year's. Gold Coast locks in multiple free fireworks sites and ticketed events for New Year's Eve.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-27.mp3" type="audio/mpeg" length="5919452" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="5781260" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-29.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Saturday, 28 November 2026</title>
-      <description>OpenAI rolls out its new Astra and Sol models, Virgin Australia pushes for long-term approval of expanded Qatar Airways-linked Doha flights, Queensland communities clean up after a major storm as the Bureau warns of a volatile severe weather season, and the Gold Coast approves a $200 million Surfers Paradise tower. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-28.mp3" type="audio/mpeg" length="5674388" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-28.mp3</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
