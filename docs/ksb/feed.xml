@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Monday, 28 December 2026</title>
+      <description>The Reserve Bank holds the cash rate at a near two-decade high of 4.85% but warns inflation risks remain into 2027. Queensland commits $44.5 million to fast-track land for more than 7,200 new homes in Mackay and Sarina. Bon Jovi confirm a Gold Coast stadium show for March 2027, their first local performance since 1992. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-28.mp3" type="audio/mpeg" length="3796124" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Sunday, 27 December 2026</title>
       <description>Australians spend a record $1.64 billion on Boxing Day, though economists warn slowing real spending and 4.9% inflation are squeezing retailer margins. A new climate study warns of a potentially catastrophic coral bleaching season ahead for the Great Barrier Reef. Gold Coast theme park Dreamworld posts a 44% jump in visitor numbers and a return to profit. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-27.mp3" type="audio/mpeg" length="3923948" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="4011644" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-29.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Saturday, 28 November 2026</title>
-      <description>Australia's unemployment rate climbs to a five-year high, Queensland releases a new ten-year plan to support volunteering ahead of the 2032 Games, and the Gold Coast Suns reshape their list with Scott Pendlebury among their trade period arrivals. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-28.mp3" type="audio/mpeg" length="4009820" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-28.mp3</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
