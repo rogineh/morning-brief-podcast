@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-28",
+  "title": "Morning Brief — Monday, 28 December 2026",
+  "description": "The Reserve Bank holds the cash rate at a near two-decade high of 4.85% but warns inflation risks remain into 2027. Queensland commits $44.5 million to fast-track land for more than 7,200 new homes in Mackay and Sarina. Bon Jovi confirm a Gold Coast stadium show for March 2027, their first local performance since 1992. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
