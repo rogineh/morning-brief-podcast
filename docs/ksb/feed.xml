@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Tuesday, 29 December 2026</title>
+      <description>Australian airports brace for one of the busiest holiday travel periods in years, with more than 23 million passengers forecast across December and January. Queensland unveils a new Health Workforce Plan targeting 46,000 additional staff by 2032. Gold Coast lifeguards reach full summer strength across 43 beaches after a record-breaking season of visits. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-29.mp3" type="audio/mpeg" length="3933668" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Monday, 28 December 2026</title>
       <description>The Reserve Bank holds the cash rate at a near two-decade high of 4.85% but warns inflation risks remain into 2027. Queensland commits $44.5 million to fast-track land for more than 7,200 new homes in Mackay and Sarina. Bon Jovi confirm a Gold Coast stadium show for March 2027, their first local performance since 1992. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-28.mp3" type="audio/mpeg" length="3796124" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="4222724" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-30.mp3</guid>
       <pubDate>Mon, 30 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Sunday, 29 November 2026</title>
-      <description>Virgin Australia's pay dispute with airport and cabin crew staff remains unresolved after stoppages at several major airports, Queensland's hospital kindergarten program keeps expanding into regional areas, and the Gold Coast's December events calendar fills up with Christmas markets and carols nights. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="4011644" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-11-29.mp3</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
