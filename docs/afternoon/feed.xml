@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Monday, 28 December 2026</title>
+      <description>Nvidia moves to retain ownership of AI systems it supplies to overseas cloud providers to curb chip smuggling to China. NAB forecasts the steepest house price fall yet, projecting a 15% peak-to-trough drop. Ipswich pushes to secure its role as a genuine Brisbane 2032 Olympics co-host city. The Gold Coast breaks ground on the $500 million Marina Mirage redevelopment. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-28.mp3" type="audio/mpeg" length="5180492" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Sunday, 27 December 2026</title>
       <description>Microsoft accelerates its post-quantum cryptography timeline to 2027 after frontier AI labs find new attacks on current encryption. The Federal Court rules Woolworths misled shoppers with its 'Prices Dropped' promotions. Queensland activates disaster recovery funding for six flood-hit western and central councils, and the Gold Coast opens tenders for a new light rail spur line to the Gold Coast University Hospital. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-27.mp3" type="audio/mpeg" length="5333348" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="5652020" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-29.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Saturday, 28 November 2026</title>
-      <description>Meta's new Muse AI models roll out across major cloud platforms, a new 'no further stay' visa condition takes effect for tourist visa arrivals, Queensland celebrates its best tourism operators at the state Tourism Awards, and the Gold Coast's GC Aqua Park earns Hall of Fame honours. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-28.mp3" type="audio/mpeg" length="5419172" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-11-28.mp3</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
