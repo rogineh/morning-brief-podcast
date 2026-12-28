@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Tuesday, 29 December 2026</title>
+      <description>A Dutch court orders Meta to halt smart glasses sales in the Netherlands over covert-filming privacy concerns. The federal government's mid-year budget update reveals $13.2 billion in net savings alongside a $25.1 billion deficit. Queensland completes stage one of a long-awaited pedestrian safety upgrade in Pomona. The Gold Coast advances plans for a new metro-style bus service ahead of the 2032 Olympics. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-29.mp3" type="audio/mpeg" length="5461004" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Monday, 28 December 2026</title>
       <description>Anthropic restricts its next Claude Opus model from assisting with AI pretraining research and delays its own training run, citing the risk of irreversible algorithmic shortcuts. Woolworths grapples with a costly second cyberattack in a week that has drawn in the federal government. Queensland marks its substitute Boxing Day public holiday with shops staying open under extended trading hours. The Gold Coast rides record visitor numbers into another bumper summer season. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-28.mp3" type="audio/mpeg" length="5852084" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="5826980" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3</guid>
       <pubDate>Mon, 30 Nov 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Sunday, 29 November 2026</title>
-      <description>OpenAI releases its restricted GPT-6 Cyber vulnerability-research model, Australians are forecast to spend a record amount over the Black Friday and Cyber Monday weekend, early works begin on a new Bruce Highway rest area at Gin Gin, and funding talks continue over the planned Gold Coast Arena. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-29.mp3" type="audio/mpeg" length="5781260" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-29.mp3</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
