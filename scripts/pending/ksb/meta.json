@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-29",
+  "title": "Morning Brief — Tuesday, 29 December 2026",
+  "description": "Australian airports brace for one of the busiest holiday travel periods in years, with more than 23 million passengers forecast across December and January. Queensland unveils a new Health Workforce Plan targeting 46,000 additional staff by 2032. Gold Coast lifeguards reach full summer strength across 43 beaches after a record-breaking season of visits. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
