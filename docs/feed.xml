@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Wednesday, 30 December 2026</title>
+      <description>A US bill tightening AI chip export controls is set to become law without President Trump's signature. Melbourne Park unveils its biggest spectator upgrade yet ahead of the 2027 Australian Open. Queensland secures a new long-term lease to revive Cairns tourism icon Double Island. A new report crowns the Gold Coast one of the nation's fastest-growing and most diversified economies. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-30.mp3" type="audio/mpeg" length="5557724" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-30.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Tuesday, 29 December 2026</title>
       <description>A Dutch court orders Meta to halt smart glasses sales in the Netherlands over covert-filming privacy concerns. The federal government's mid-year budget update reveals $13.2 billion in net savings alongside a $25.1 billion deficit. Queensland completes stage one of a long-awaited pedestrian safety upgrade in Pomona. The Gold Coast advances plans for a new metro-style bus service ahead of the 2032 Olympics. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-29.mp3" type="audio/mpeg" length="5461004" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5671556" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-01.mp3</guid>
       <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Monday, 30 November 2026</title>
-      <description>Anthropic rolls out a read-only personal finance feature in Claude, Australia's top exporters are celebrated at the national Export Awards in Canberra, Mackay Base Hospital's long-term expansion masterplan moves ahead, and construction continues on the new Gold Coast Music Hall. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3" type="audio/mpeg" length="5826980" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-11-30.mp3</guid>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
