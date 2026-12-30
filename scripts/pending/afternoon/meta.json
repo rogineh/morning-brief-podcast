@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "title": "Daily Brief — Afternoon Edition — Wednesday, 30 December 2026",
+  "description": "Google DeepMind's Neel Nanda resigns warning of an 'AI Chernobyl' as safety staff departures mount across major labs. A federal report shows committed investment in Australia's resources and energy projects at a four-year high. Queensland names the first five of 22 new schools opening in Logan and Ipswich for 2027. Two Gold Coast manufacturers secure $1.77 million to expand defence production capability. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
