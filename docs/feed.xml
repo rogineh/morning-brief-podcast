@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Thursday, 31 December 2026</title>
+      <description>The New York Times sues xAI, seeking the destruction of Grok models it alleges were trained on unlicensed articles. Australia unveils a Naval Shipbuilding and Sustainment Plan committing up to $222 billion over the next decade. Queensland talks up a Far North tungsten mine expansion aimed at the US defence market, though no formal supply contract is yet signed. The Gold Coast's Dreamworld marks 45 years as it plots its next expansion. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-31.mp3" type="audio/mpeg" length="5120228" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Wednesday, 30 December 2026</title>
       <description>A US bill tightening AI chip export controls is set to become law without President Trump's signature. Melbourne Park unveils its biggest spectator upgrade yet ahead of the 2027 Australian Open. Queensland secures a new long-term lease to revive Cairns tourism icon Double Island. A new report crowns the Gold Coast one of the nation's fastest-growing and most diversified economies. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-30.mp3" type="audio/mpeg" length="5557724" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-02.mp3" type="audio/mpeg" length="5789276" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-02.mp3</guid>
       <pubDate>Wed, 02 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Tuesday, 1 December 2026</title>
-      <description>OpenAI retires two older ChatGPT voice modes ahead of a December 11 deadline, the Bureau of Meteorology flags a hot and volatile summer outlook, Ballymore's upgrade to become rugby's new national home continues, and Dreamworld unveils a $200 million hotel proposal. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5671556" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>

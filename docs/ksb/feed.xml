@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Thursday, 31 December 2026</title>
+      <description>Supermaxi Tribeca Loyal claims line honours in the Sydney to Hobart yacht race. Queensland hits a major earthworks milestone on the Brisbane 2032 Olympic stadium at Victoria Park. The Gold Coast permanently closes a stretch of the Surfers Paradise Esplanade to vehicles, clearing the way for a major redevelopment. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-31.mp3" type="audio/mpeg" length="3899540" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Wednesday, 30 December 2026</title>
       <description>Cricket fans count down to the Pink Test series decider at the SCG as New Zealand holds a 1-0 series lead over Australia. Queensland awards a design and pre-construction contract for Stage 2 of the Sunshine Coast's direct rail line, The Wave. The Gold Coast breaks ground on a $42 million transformation of Pizzey Park, delivering the city's first competition-standard athletics track. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-30.mp3" type="audio/mpeg" length="3755300" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-02.mp3" type="audio/mpeg" length="4104188" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-02.mp3</guid>
       <pubDate>Wed, 02 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Tuesday, 1 December 2026</title>
-      <description>Australia and its AUKUS partners sign a new submarine mobilisation agreement, Queensland again leads the nation for interstate migration gains, and the Gold Coast's major Coombabah sewage treatment plant upgrade enters final commissioning. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="4347188" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
