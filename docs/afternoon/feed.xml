@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Thursday, 31 December 2026</title>
+      <description>Sam Altman pushes Washington to create a new federal agency overseeing advanced AI systems. Victoria's new Coalition government takes its first step to scrap Labor's gas connection ban. Queensland flags elevated bushfire risk across the state for the 2026-27 summer season. The Gold Coast Titans secure $25 million toward a new high performance centre at Carrara. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-31.mp3" type="audio/mpeg" length="5191460" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Wednesday, 30 December 2026</title>
       <description>Google DeepMind's Neel Nanda resigns warning of an 'AI Chernobyl' as safety staff departures mount across major labs. A federal report shows committed investment in Australia's resources and energy projects at a four-year high. Queensland names the first five of 22 new schools opening in Logan and Ipswich for 2027. Two Gold Coast manufacturers secure $1.77 million to expand defence production capability. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-30.mp3" type="audio/mpeg" length="5197052" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-02.mp3" type="audio/mpeg" length="5634476" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-02.mp3</guid>
       <pubDate>Wed, 02 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Tuesday, 1 December 2026</title>
-      <description>ChatGPT's search traffic reaches about a fifth of Google's volume, household energy bills remain a cost-of-living focus heading into Christmas, Queensland begins the design search for its first whitewater Olympic venue, and the Gold Coast's tourism sector benefits from new direct flight connections. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-01.mp3" type="audio/mpeg" length="5821028" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
