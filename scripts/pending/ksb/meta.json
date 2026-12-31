@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "title": "Morning Brief — Friday, 1 January 2027",
+  "description": "The first of several scheduled cuts to the federal home battery rebate takes effect today. A new Legacy House support hub for veterans and their families officially opens in Brisbane. The Gold Coast's new Coomera Hospital is set to move into full construction as its contract with builder Multiplex is finalised. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "ksb",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/ksb",
+    "channel_title": "Morning Brief — Australia Edition",
+    "channel_description": "A short daily news brief covering Australian national news, Queensland, and the Gold Coast — made to listen to on the morning drive."
+  }
+}
