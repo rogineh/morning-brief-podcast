@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "title": "Daily Brief — Afternoon Edition — Friday, 1 January 2027",
+  "description": "CES 2027 prepares to open in Las Vegas with hybrid and physical AI as its dominant themes. Australia's overhauled political donation and election funding laws come into force. Queensland's streamlined drink and drug driving laws mark a month in effect. The Gold Coast weighs development partner interest in its $300 million Nerang precinct renewal. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.",
+  "show": {
+    "docs_subdir": "afternoon",
+    "site_base": "https://rogineh.github.io/morning-brief-podcast/afternoon",
+    "channel_title": "Daily Brief — Afternoon Edition",
+    "channel_description": "A short daily news brief covering technology and AI, Australian national news, Queensland, and the Gold Coast — made for your afternoon drive."
+  }
+}
