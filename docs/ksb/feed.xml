@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/ksb/</link>
     </image>
     <item>
+      <title>Morning Brief — Saturday, 2 January 2027</title>
+      <description>Medicare's Urgent Care Clinics are now funded for the long term nationwide, Queensland unveils a four-lane design for a new Bribie Island bridge, and the Gold Coast Titans will open the 2027 NRL season in Las Vegas. 오늘 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2027-01-02.mp3" type="audio/mpeg" length="3968564" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Morning Brief — Friday, 1 January 2027</title>
       <description>The first of several scheduled cuts to the federal home battery rebate takes effect today. A new Legacy House support hub for veterans and their families officially opens in Brisbane. The Gold Coast's new Coomera Hospital is set to move into full construction as its contract with builder Multiplex is finalised. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2027-01-01.mp3" type="audio/mpeg" length="3839276" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="4447244" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Morning Brief — Thursday, 3 December 2026</title>
-      <description>House prices fall across every Australian capital city for the first time in fifteen years, though mortgage repayments barely ease. The expanded Hervey Bay Hospital officially opens as the first project under Queensland's Hospital Rescue Plan, and the Gold Coast sees a $160 million beachfront apartment project approved at Palm Beach. 한국어 방송도 이어집니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="4364084" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/ksb/audio/brief-2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
