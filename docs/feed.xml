@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/</link>
     </image>
     <item>
+      <title>Daily Brief — Morning Edition — Saturday, 2 January 2027</title>
+      <description>OpenAI's new GPT-6.2 Cyber model for security defenders, new Australian migration and visa rules taking effect, heatwave warnings across Queensland, and the Gold Coast light rail's first full summer season on the extended Helensvale-to-Burleigh Heads line.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2027-01-02.mp3" type="audio/mpeg" length="5184884" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Morning Edition — Friday, 1 January 2027</title>
       <description>Google agrees to pay $1 billion to settle FTC claims it rolled out Gemini to children without proper consent. A batch of new Australian laws takes effect on New Year's Day, from gambling ad limits to political donation caps. Queensland's smoke alarm reforms reach their final deadline for all remaining homes. The Gold Coast's $160 million Coral Palm Beach apartment tower breaks ground. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2027-01-01.mp3" type="audio/mpeg" length="5587820" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="6353228" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Morning Edition — Thursday, 3 December 2026</title>
-      <description>Google begins piloting AI content payments for publishers, Melbourne's airport rail link enters a new phase with a preferred bidder selected, Queensland's Sunshine Coast rail link advances toward 2032, and the Gold Coast Convention Centre posts a $383 million economic impact result. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="6670508" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/audio/brief-2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
