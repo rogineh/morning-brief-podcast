@@ -16,6 +16,13 @@
       <link>https://rogineh.github.io/morning-brief-podcast/afternoon/</link>
     </image>
     <item>
+      <title>Daily Brief — Afternoon Edition — Saturday, 2 January 2027</title>
+      <description>Google launches its new Gemini Helium model for high-volume AI workloads, Australia's under-16 social media ban passes a mixed one-year mark, Queensland's Wave Stage 2 rail project advances with a design contract, and a $500-million-plus Burleigh Heads tower rises on the Gold Coast. 오늘 브리핑에 이어 한국어 방송이 이어집니다.</description>
+      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2027-01-02.mp3" type="audio/mpeg" length="4577372" />
+      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +1000</pubDate>
+    </item>
+    <item>
       <title>Daily Brief — Afternoon Edition — Friday, 1 January 2027</title>
       <description>CES 2027 prepares to open in Las Vegas with hybrid and physical AI as its dominant themes. Australia's overhauled political donation and election funding laws come into force. Queensland's streamlined drink and drug driving laws mark a month in effect. The Gold Coast weighs development partner interest in its $300 million Nerang precinct renewal. 오늘의 브리핑에 이어 한국어 방송이 이어집니다.</description>
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2027-01-01.mp3" type="audio/mpeg" length="5553908" />
@@ -217,13 +224,6 @@
       <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-04.mp3" type="audio/mpeg" length="6415100" />
       <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 06:30:00 +1000</pubDate>
-    </item>
-    <item>
-      <title>Daily Brief — Afternoon Edition — Thursday, 3 December 2026</title>
-      <description>OpenAI launches a beta letting businesses claim profiles and deploy customer-facing AI agents inside ChatGPT, economists widely expect the RBA to hold rates at next week's meeting, debate continues over Queensland's crocodile-inhabited 2032 Olympic rowing venue, and the Gold Coast opens tenders for its next light rail extension. 한국어로도 브리핑을 전해드립니다.</description>
-      <enclosure url="https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-03.mp3" type="audio/mpeg" length="6282764" />
-      <guid isPermaLink="false">https://rogineh.github.io/morning-brief-podcast/afternoon/audio/brief-2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +1000</pubDate>
     </item>
   </channel>
 </rss>
